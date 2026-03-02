@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Débouchage de canalisation dans le Haut-Rhin | Intervention 7j/7
+    </title>
+
+    <meta
+      name="description"
+      content="Entreprise de débouchage de canalisation dans le Haut-Rhin. Intervention rapide 7j/7, particuliers et professionnels."
+    />
+
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+
+  <body class="font-sans text-gray-800">
+    <!-- HEADER / NAVBAR -->
+    <header>
+      <nav
+        class="fixed top-0 left-0 w-full h-20 sm:h-24 bg-linear-to-r from-orange-500 to-white flex items-center justify-between px-4 sm:px-8 z-50"
+      >
+        <!-- LOGO -->
+        <img
+          src="./logo-dms.png"
+          class="h-14 sm:h-20 w-auto rounded-full"
+          alt="Logo Débouchage Multi Services"
+        />
+
+        <!-- MENU DESKTOP -->
+        <ul
+          class="hidden md:flex gap-6 lg:gap-10 font-medium text-sm lg:text-base"
+        >
+          <li><a href="#" class="hover:underline">Accueil</a></li>
+          <li><a href="#" class="hover:underline">Services</a></li>
+          <li><a href="#" class="hover:underline">Avis client</a></li>
+          <li><a href="#" class="hover:underline">Actualités</a></li>
+          <li><a href="#" class="hover:underline">Contact</a></li>
+        </ul>
+
+        <!-- BOUTON BURGER (MOBILE) -->
+        <button
+          id="menu-btn"
+          class="md:hidden text-3xl"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+
+      <!-- MENU MOBILE -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden fixed top-20 sm:top-24 left-0 w-full bg-white shadow-lg z-40"
+      >
+        <ul class="flex flex-col items-center gap-6 py-8 font-medium">
+          <li><a href="#" class="hover:underline">Accueil</a></li>
+          <li><a href="#" class="hover:underline">Services</a></li>
+          <li><a href="#" class="hover:underline">Avis client</a></li>
+          <li><a href="#" class="hover:underline">Actualités</a></li>
+          <li><a href="#" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="pt-24 sm:pt-28 px-4 sm:px-8 max-w-7xl mx-auto space-y-20">
+      <div class="w-full max-w-7xl mx-auto">
+        <!-- Carrousel -->
+        <div class="relative overflow-hidden rounded-xl shadow-md">
+          <!-- Slides -->
+          <div
+            class="carousel-inner flex transition-transform duration-500 ease-in-out"
+          >
+            <div class="slide min-w-full flex-shrink-0">
+              <img
+                class="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover"
+                src="https://images.pexels.com/photos/1242764/pexels-photo-1242764.jpeg"
+                alt="Débouchage de canalisation"
+              />
+            </div>
+
+            <div class="slide min-w-full flex-shrink-0">
+              <img
+                class="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover"
+                src="https://images.pexels.com/photos/1329711/pexels-photo-1329711.jpeg"
+                alt="Intervention plomberie"
+              />
+            </div>
+
+            <div class="slide min-w-full flex-shrink-0">
+              <img
+                class="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover"
+                src="https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg"
+                alt="Inspection canalisation"
+              />
+            </div>
+
+            <div class="slide min-w-full flex-shrink-0">
+              <img
+                class="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover"
+                src="https://images.pexels.com/photos/2739013/pexels-photo-2739013.jpeg"
+                alt="Camion d'intervention"
+              />
+            </div>
+
+            <div class="slide min-w-full flex-shrink-0">
+              <img
+                class="w-full h-[220px] sm:h-[320px] md:h-[420px] object-cover"
+                src="https://images.pexels.com/photos/3555161/pexels-photo-3555161.jpeg"
+                alt="Service débouchage 7j/7"
+              />
+            </div>
+          </div>
+
+          <!-- Boutons -->
+          <div class="absolute inset-0 flex items-center justify-between px-4">
+            <button
+              id="prev"
+              class="bg-white/80 hover:bg-white px-4 py-2 rounded-full shadow text-sm"
+            >
+              Précédent
+            </button>
+
+            <button
+              id="next"
+              class="bg-white/80 hover:bg-white px-4 py-2 rounded-full shadow text-sm"
+            >
+              Suivant
+            </button>
+          </div>
+
+          <!-- Dots -->
+          <div
+            class="carousel-dots absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"
+          ></div>
+        </div>
+      </div>
+
+      <!-- HERO -->
+      <section class="space-y-4 text-center sm:text-left">
+        <h1 class="text-xl sm:text-2xl lg:text-3xl font-bold">
+          Débouchage de canalisation dans le Haut-Rhin
+        </h1>
+
+        <p class="max-w-3xl mx-auto sm:mx-0 text-sm sm:text-base">
+          Entreprise spécialisée dans le débouchage de canalisations,
+          intervention rapide 7j/7 dans tout le Haut-Rhin.
+        </p>
+      </section>
+
+      <!-- PRÉSENTATION -->
+      <section class="space-y-8">
+        <h2 class="text-lg sm:text-xl font-semibold text-center sm:text-left">
+          Qui sommes-nous ?
+        </h2>
+
+        <div class="flex flex-col lg:flex-row items-center gap-10">
+          <p class="lg:w-1/2 text-sm sm:text-base">
+            Nous sommes une entreprise spécialisée dans le débouchage de
+            canalisations située dans le Haut-Rhin, experte depuis plus de 10
+            ans. Nous intervenons rapidement pour particuliers et
+            professionnels.
+          </p>
+
+          <img
+            class="lg:w-1/2 w-full max-w-md lg:max-w-full rounded-lg"
+            src="https://png.pngtree.com/thumb_back/fh260/background/20240522/pngtree-abstract-cloudy-background-beautiful-natural-streaks-of-sky-and-clouds-red-image_15684333.jpg"
+            width="400"
+            height="300"
+            alt="Intervention de débouchage de canalisation"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!-- TARIFS -->
+      <section class="space-y-10">
+        <h2 class="text-center text-lg sm:text-xl font-semibold">Nos tarifs</h2>
+
+        <div class="flex flex-wrap justify-center gap-8">
+          <article class="border bg-white w-full sm:w-72 shadow-sm">
+            <div class="bg-amber-300 p-6">
+              <h3 class="text-center text-xl font-bold">Tarif 1</h3>
+            </div>
+
+            <div class="bg-fuchsia-800 text-center text-white py-4">
+              <span class="text-2xl font-semibold">100€</span>
+            </div>
+
+            <div class="p-6">
+              <ul class="list-disc list-inside space-y-2 text-sm">
+                <li>Déplacement inclus</li>
+                <li>Diagnostic rapide</li>
+                <li>Intervention efficace</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-24 py-8 text-center bg-stone-100 text-sm">
+      <p>© 2026 – Débouchage Haut-Rhin</p>
+    </footer>
+    <script>
+      const carousel = document.querySelector(".carousel-inner");
+      const slides = document.querySelectorAll(".slide");
+      const prevBtn = document.getElementById("prev");
+      const nextBtn = document.getElementById("next");
+
+      let index = 0;
+      const totalSlides = slides.length;
+
+      function updateCarousel() {
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+      }
+
+      nextBtn.addEventListener("click", () => {
+        index = (index + 1) % totalSlides;
+        updateCarousel();
+      });
+
+      prevBtn.addEventListener("click", () => {
+        index = (index - 1 + totalSlides) % totalSlides;
+        updateCarousel();
+      });
+    </script>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+        btn.setAttribute(
+          "aria-expanded",
+          menu.classList.contains("hidden") ? "false" : "true"
+        );
+      });
+    </script>
+  </body>
+</html>

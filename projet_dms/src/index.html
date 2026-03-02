@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Débouchage canalisation - Haut-Rhin</title>
+    <link href="./output.css" rel="stylesheet" />
+    <style>
+      /* * {
+        outline: 1px solid red;
+      } */
+    </style>
+  </head>
+
+  <body>
+    <header
+      class="fixed top-0 left-0 w-full border-white shadow-sm shadow-gray-400 bg-white z-50"
+    >
+      <div class="bg-orange-500 text-white text-center py-2 text-sm">
+        Intervention 7j/7 / Devis gratuit
+      </div>
+      <nav
+        class="flex items-center justify-between relative p-2 max-w-7xl mx-auto"
+      >
+        <!-- Logo -->
+        <img
+          src="./logo-dms.png"
+          class="h-16 md:h-24 w-auto rounded-full"
+          alt="Logo DMS"
+        />
+
+        <!-- Bouton hamburger pour mobile -->
+        <button id="menu-button" class="md:hidden relative w-8 h-8">
+          <span
+            class="absolute left-0 top-0 w-full h-1 bg-orange-500 rounded transition-all duration-300"
+          ></span>
+          <span
+            class="absolute left-0 top-3 w-full h-1 bg-orange-500 rounded transition-all duration-300"
+          ></span>
+          <span
+            class="absolute left-0 top-6 w-full h-1 bg-orange-500 rounded transition-all duration-300"
+          ></span>
+        </button>
+
+        <!-- Menu -->
+        <ul
+          class="hidden md:flex md:gap-6 flex-col md:flex-row absolute top-full left-0 bg-white md:bg-transparent w-full md:static md:w-auto md:p-0 text-blue-950 border-t border-gray-200 md:border-transparent p-11 font-bold"
+          id="menu"
+        >
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Avis client</a></li>
+          <li><a href="#">Actualités</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="relative w-full h-[500px]">
+      <!-- Image de fond -->
+      <img
+        src="https://debouchage-express-67.com/wp-content/uploads/2023/12/Debouchage-canalisation-etapes-1024x675.png"
+        alt="Background"
+        class="w-full h-full object-cover"
+      />
+
+      <!-- Overlay sombre pour améliorer la lisibilité -->
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <!-- Contenu centré -->
+      <div
+        class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-4"
+      >
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">
+          Débouchage de canalisation à Cernay et dans le Haut-Rhin (68)
+        </h1>
+        <a
+          href="tel:0600000000"
+          class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-md text-lg transition inline-block"
+        >
+          📞 Appelez maintenant
+        </a>
+      </div>
+    </div>
+
+    <main class="max-w-6xl mx-auto px-4 text-center mt-5">
+      <h2 class="text-4xl text-blue-950 uppercase font-bold">
+        Intervention rapide 7j/7 pour tous vos problèmes de canalisation
+      </h2>
+      <p class="text-blue-950">
+        Entreprise spécialisée dans le débouchage de canalisations, intervention
+        rapide 7j/7 dans tout le Haut-Rhin.
+      </p>
+
+      <section class="text-blue-950">
+        <h2>Présentation</h2>
+        <div class="flex flex-col">
+          <p>
+            Nous sommes une entreprise spécialisée dans le débouchage de
+            canalisations située dans le Haut-Rhin, experte depuis plus de 10
+            ans.
+          </p>
+        </div>
+      </section>
+
+      <section class="mt-5">
+        <h2 class="text-center text-3xl text-blue-950">Tarifs</h2>
+        <div
+          class="flex flex-col md:flex-row justify-center gap-10 items-center md:flex-wrap mt-3"
+        >
+          <article class="w-full shadow-2xl border-b rounded-3xl border-white">
+            <div
+              class="bg-gradient-to-r from-orange-500 via-orange-600 to-orange-700 border border-orange-500 text-2xl text-white rounded-t-3xl p-1"
+            >
+              <p>DÉBOUCHAGE CANALISATION</p>
+            </div>
+            <div class="bg-blue-950 text-white p-6">
+              <span class="text-[50px]">100€</span
+              ><span class="text-[20px]">/TTC</span>
+            </div>
+            <div class="h-[40vh]">
+              <ul class="text-gray-700 text-2xl p-12">
+                <li>test</li>
+                <li>test</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h3>Nos avis clients</h3>
+
+        <div class="border w-full h-[250px]">
+          <div class="text-center p-20">Test1</div>
+        </div>
+      </section>
+      <div class="mt-10">
+        <ul>
+          <li><a>Questions fréquentes</a></li>
+          <li><a>Laisser un avis</a></li>
+          <li><a></a></li>
+          <li><a></a></li>
+          <li><a></a></li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="bottom-0 left-0 right-0 relative md:relative mt-10">
+      <p class="text-center">© 2026 – Débouchage Haut-Rhin</p>
+    </footer>
+    <script>
+      const menuButton = document.getElementById("menu-button");
+      const menu = document.querySelector("nav > ul");
+      const spans = menuButton.querySelectorAll("span");
+
+      menuButton.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+
+        // Animation burger → croix
+        // Animation burger → croix parfaite
+        spans[0].classList.toggle("rotate-45");
+        spans[0].classList.toggle("translate-y-3");
+
+        spans[1].classList.toggle("opacity-0");
+
+        spans[2].classList.toggle("-rotate-45");
+        spans[2].classList.toggle("-translate-y-3");
+      });
+    </script>
+    <script></script>
+  </body>
+</html>
